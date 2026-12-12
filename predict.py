@@ -5,7 +5,7 @@ from preprocess import preprocess_text
 
 model = joblib.load("models/naive_bayes.pkl")
 vectorizer = joblib.load("models/vectorizer.pkl")
-
+# Phân loại văn bản tin tức bằng mô hình đã huấn luyện
 print("===== TEXT CLASSIFICATION =====")
 
 while True:
@@ -28,3 +28,5 @@ while True:
 
     for label, prob in zip(model.classes_, probability[0]):
         print(f"{label:15}: {prob*100:.2f}%")
+
+        

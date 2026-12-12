@@ -12,7 +12,7 @@ from sklearn.metrics import (
     classification_report,
     confusion_matrix
 )
-
+# Huấn luyện và đánh giá mô hình Multinomial Naive Bayes
 # ============================
 # 1. Đọc dữ liệu
 # ============================

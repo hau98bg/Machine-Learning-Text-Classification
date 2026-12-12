@@ -1,5 +1,5 @@
 import re
-
+# Tiền xử lý văn bản trước khi vector hoa
 def preprocess_text(text):
     """
     Tiền xử lý văn bản.
